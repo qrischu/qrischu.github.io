@@ -46,5 +46,17 @@
   },
   "tools/index.qmd": {
     "index.html": "75938970"
+  },
+  "blog/index.qmd": {
+    "index.html": "d30137b9"
+  },
+  "blog/third_post/index.qmd": {
+    "index.html": "8fba02c1"
+  },
+  "blog/fourth-post/index.qmd": {
+    "index.html": "ec02badd"
+  },
+  "blog/third-post/index.qmd": {
+    "index.html": "986883b7"
   }
 }

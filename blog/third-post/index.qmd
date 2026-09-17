@@ -1,0 +1,14 @@
+---
+title: "Teaching PhD course on DCE"
+description: "Discrete Choice Experiments in Agricultural, Food, and Environmental Economics"
+author: "Chris"
+date: "9/05/2026"
+image: "SLU-logo.png"
+categories:
+  - Non-market valuation
+  - DCE
+---
+
+I'll be co-teaching a course on *Discrete Choice Experiments in Agricultural, Food, and Environmental Economics* at the Swedish University of Agricultual Science in Uppsala jointly with Julian Sagebiel.
+
+This is intended for PhD students interested in advanced non-market valuation. Teaching will be on site from November 2nd to November 6th at Uppsala campus.

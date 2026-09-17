@@ -25,6 +25,9 @@ website:
       - href: projects/index.qmd
         text: Projects
         icon: gear
+      - href: blog/index.qmd
+        text: Blog
+        icon: send
       - href: assets/cv.pdf
         text: CV
         icon: bullseye

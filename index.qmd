@@ -15,6 +15,9 @@ about: # https://quarto.org/docs/websites/website-about.html
     - icon: orcid
       text: ORCID
       href: https://orcid.org/0000-0003-2637-8178
+    - icon: google
+      text: Scholar
+      href: https://scholar.google.de/citations?user=D6pQZb0AAAAJ&hl=de
 ---
 
 ## Intro

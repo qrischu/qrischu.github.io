@@ -1,16 +1,15 @@
 ---
-title: "Second Post"
-description: "Post description for second post"
-author: "Alicia"
-date: "5/23/2021"
-image: "cover.jpg"
+title: "New paper in JEEM"
+description: "Contingent valuation of biodiversity measures"
+author: "Chris"
+date: "09/02/2026"
+image: "paper.png"
 categories:
-  - Science
-  - Data
+  - Non-market valuation
+  - CVM
 ---
+Our paper *"Convergent Validity in Incentive-Compatible Contingent Valuation: Bid-vector and elicitation format effects"* is now published in the Special Issue on *Non-Market Valuation* in the *Journal of Environmental Economics and Management* (JEEM). It was quite a long road, starting with a discussion of which elicitation format we should use in our study. Every co-author had a different opinion, and in the end we couldn't settle on just one. The only way forward was to apply all of them in a pre-registered experimental design and see whether they converged. This process really shows how great research papers are often the product of curiosity, rather than a strict response to an advertised research call. I'm really glad about how it worked out in the end.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+The paper essentially tests whether three "theory-driven" ways of asking people about their willingness to pay, a simple yes/no vote, a payment card, and an open-ended question, actually agree with each other once you try to make them all incentive-compatible. We ran a large pre-registered survey (over 12,000 people across six European countries) asking about willingness to pay for an EU-wide biodiversity program, and we also varied the range of amounts people were shown. We find that the formats *don't* agree: people's stated willingness to pay differs substantially depending on which format they got, and even within the same format, it changes depending on which range of amounts was shown. Some of this comes down to behavioral factors (people tend to just keep saying "yes" as the amounts get higher in the simple yes/no format), but some of it also comes down to how the underlying statistics are modeled, which was a bit of a surprising twist for us.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis imperdiet massa tincidunt nunc pulvinar sapien et ligula. Amet cursus sit amet dictum sit amet. Eget duis at tellus at urna condimentum. Convallis aenean et tortor at risus viverra. Tincidunt ornare massa eget egestas purus viverra accumsan. Et malesuada fames ac turpis egestas. At imperdiet dui accumsan sit amet. Ut ornare lectus sit amet est placerat. Enim nulla aliquet porttitor lacus luctus accumsan tortor posuere. Duis ultricies lacus sed turpis tincidunt id aliquet risus. Mattis enim ut tellus elementum sagittis. Dui id ornare arcu odio ut. Natoque penatibus et magnis dis. Libero justo laoreet sit amet cursus sit. Sed faucibus turpis in eu. Tempus iaculis urna id volutpat lacus laoreet.
-
-Phasellus vestibulum lorem sed risus. Eget felis eget nunc lobortis mattis. Sit amet aliquam id diam maecenas ultricies. Egestas maecenas pharetra convallis posuere morbi. Etiam erat velit scelerisque in dictum non consectetur a erat. Cras fermentum odio eu feugiat pretium nibh ipsum consequat. Viverra accumsan in nisl nisi scelerisque. Et netus et malesuada fames ac. Amet tellus cras adipiscing enim eu turpis egestas pretium aenean. Eget lorem dolor sed viverra ipsum nunc aliquet. Ultrices dui sapien eget mi proin sed libero enim sed. Ultricies mi eget mauris pharetra et ultrices neque. Ipsum suspendisse ultrices gravida dictum. A arcu cursus vitae congue mauris rhoncus aenean vel. Gravida arcu ac tortor dignissim convallis. Nulla posuere sollicitudin aliquam ultrices.
+The paper can be found [here](https://doi.org/10.1016/j.jeem.2026.103410).

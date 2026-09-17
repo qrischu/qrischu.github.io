@@ -15,6 +15,10 @@ My PhD research investigated farmer preferences for the institutional design of 
 
 ## Publications
 
+Sagebiel, J., **Schulze, C.**, & Rommel, J. (2026). A Pre-Registration Template for Transparent Choice Experiment Research. *Q Open*, qoag026.
+
+Zawadzki, W., Czajkowski, M., Rommel, J., Sagebiel, J., & **Schulze, C.** (2026). Convergent Validity in Incentive-Compatible Contingent Valuation: Bid-vector and elicitation format effects. *Journal of Environmental Economics and Management*, 103410.
+
 Budziński, W., Czajkowski, M., Le Clec’h, S., Markiewicz, O., Matzdorf, B., Opatrný, M., ... & Zawadzki, W. (2026). Volumetric choice experiments and welfare measures in a subsidy-driven context. *Resource and Energy Economics*, 101572.
 
 Rønn, T. H., **Schulze, C.**, Czajkowski, M., Matzdorf, B., Moreno-Pérez, O. M., Olsen, S. B., ... & Zawadzki, W. (2026). Weak pulse: a Q-methodology study of stakeholder viewpoints on barriers in European food legume value chains. *Food Policy*, 139, 103033.

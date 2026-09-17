@@ -1,16 +1,16 @@
 ---
-title: "First Post"
-description: "Post description for first post"
-author: "Alicia"
-date: "5/22/2021"
-image: "cover.jpg"
+title: "CBEAR meets REECAP"
+description: "Research visit at University of Guelph"
+author: "Chris"
+date: "08/13/2026"
+image: "pres.jpg"
 categories:
-  - Science
-  - Technology
+  - Research
+  - Auctions
 ---
 
-Sed risus ultricies tristique nulla aliquet. Neque volutpat ac tincidunt vitae semper quis lectus nulla.
+It all started in June 2022, when I met Tongzhe Li at the REECAP meeting in Uppsala, Sweden. Tongzhe, an active member of the CBEAR network in North America, had come across the pond to tell us about the FARE Lab she had just established at the University of Guelph. I was lucky enough to grab one of her FARE Lab t-shirts, which has reminded me of her lab in Canada ever since.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Enim sed faucibus turpis in eu mi bibendum neque. Ac orci phasellus egestas tellus rutrum tellus pellentesque eu. Velit sed ullamcorper morbi tincidunt ornare massa. Sagittis id consectetur purus ut faucibus pulvinar elementum integer. Tincidunt nunc pulvinar sapien et ligula ullamcorper malesuada proin libero. Lobortis feugiat vivamus at augue eget arcu. Aliquam ut porttitor leo a diam sollicitudin tempor id eu. Mauris a diam maecenas sed enim ut sem viverra aliquet. Enim ut tellus elementum sagittis vitae et leo duis. Molestie at elementum eu facilisis sed odio morbi quis commodo. Sapien pellentesque habitant morbi tristique senectus. Quam vulputate dignissim suspendisse in est. Nulla pellentesque dignissim enim sit amet venenatis urna cursus eget.
+Now, in 2026, I finally took the opportunity to visit her and present potential research ideas that could be implemented at the Innovation Centre for Agricultural System Transformation (IAT) at ZALF, such as auction designs for agri-environmental contracts, for example. I gave a talk on *Farmer Behavior in Agri-Environmental Contract Design*.
 
-Velit aliquet sagittis id consectetur purus ut faucibus pulvinar elementum. Viverra mauris in aliquam sem fringilla ut morbi tincidunt augue. Tortor at auctor urna nunc id. Sit amet consectetur adipiscing elit duis tristique sollicitudin. Aliquet nibh praesent tristique magna sit amet purus. Tristique senectus et netus et malesuada fames ac turpis. Hac habitasse platea dictumst quisque. Auctor neque vitae tempus quam pellentesque nec nam aliquam. Ultrices tincidunt arcu non sodales neque sodales ut etiam. Iaculis at erat pellentesque adipiscing. Cras tincidunt lobortis feugiat vivamus. Nisi est sit amet facilisis magna etiam. Pharetra pharetra massa massa ultricies mi quis hendrerit. Vitae sapien pellentesque habitant morbi tristique senectus. Ornare aenean euismod elementum nisi quis eleifend quam adipiscing vitae.
+I'm very glad about how things worked out, and I'm looking forward to seeing how future projects in Germany can draw on the experiences gained from auction research in Canada.
