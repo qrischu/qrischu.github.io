@@ -1,6 +1,6 @@
 ---
 title: Teaching
-image: ../images/conservation.png
+image: ../images/conservation_red.png
 about: # https://quarto.org/docs/websites/website-about.html
   template: marquee
 ---

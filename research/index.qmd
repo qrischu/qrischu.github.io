@@ -1,6 +1,6 @@
 ---
 title: Research & Publications
-image: ../images/bohne_cut.png
+image: ../images/bohne_cut_red.png
 about: # https://quarto.org/docs/websites/website-about.html
   template: marquee
 ---
