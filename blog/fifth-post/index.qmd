@@ -1,0 +1,16 @@
+---
+title: "Transdisciplinary methodologies for working landscape resilience"
+description: "International workshop in Göttingen"
+author: "Chris"
+date: "12/08/2026"
+image: "gottingen.png"
+categories:
+  - Transdisciplinary science
+  - Q-methodology
+---
+
+Last week I had the pleasure of taking part in an international workshop on transdisciplinary methods for building resilience in working landscapes. The workshop brought together around 20 natural and social scientists from ecology, economics and agriculture to discuss the different dimensions of landscape resilience.
+
+I presented Q-methodology as a tool for understanding stakeholder subjectivity in landscape research. This matters for policy design because stakeholders hold different values, and those differences can lead to conflict. My talk combined a critical review of the literature with an application of the method.
+
+Many thanks to Elena Velado Alonso for the invitation.
