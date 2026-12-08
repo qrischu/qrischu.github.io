@@ -2,6 +2,7 @@
   {
     "listing": "/blog/index.html",
     "items": [
+      "/blog/fifth-post/index.html",
       "/blog/fourth-post/index.html",
       "/blog/third-post/index.html",
       "/blog/second-post/index.html",
