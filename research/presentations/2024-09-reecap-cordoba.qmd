@@ -1,0 +1,35 @@
+---
+title: "Exploring consumer information seeking in integrating agri-environmental and food policy"
+author:
+  - Christoph Schulze
+  - Tobias Vorlaufer
+  - Julian Sagebiel
+  - Bettina Matzdorf
+  - Mikołaj Czajkowski
+  - Wojciech Zawadzki
+  - Katarzyna Zagórska
+event: "6th REECAP Annual Meeting"
+location: "Córdoba, Spain"
+when: "24 September 2024"
+date: 2024-09-24   # used for sorting; only month and year are shown
+image: ../../images/talks/cordoba.jpg
+image-alt: "Roman bridge and Mosque-Cathedral in Córdoba"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I presented our work on consumer information seeking and how it can help to integrate agri-environmental and food policy. The talk was part of the annual meeting of the Research Network on Economic Experiments for the CAP (REECAP) at the University of Córdoba.
+
+::: {.photo-credit}
+Preview photo: [Centro Histórico, 16.9 -- 2023 -- Córdoba, España](https://commons.wikimedia.org/wiki/File:Centro_Hist%C3%B3rico,_16.9_--_2023_--_C%C3%B3rdoba,_Espa%C3%B1a.jpg) by Jose María Ligero Loarte, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons (resized and cropped).
+:::
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

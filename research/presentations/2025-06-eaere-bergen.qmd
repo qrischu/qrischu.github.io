@@ -1,0 +1,39 @@
+---
+title: "Exploring consumer information seeking in integrating agri-environmental and food policy"
+author:
+  - Christoph Schulze
+  - Tobias Vorlaufer
+  - Julian Sagebiel
+  - Bettina Matzdorf
+  - Mikołaj Czajkowski
+  - Wojciech Zawadzki
+  - Katarzyna Zagórska
+event: "Annual Conference of the European Association of Environmental and Resource Economists"
+location: "Bergen, Norway"
+when: "17 June 2025"
+date: 2025-06-17   # used for sorting; only month and year are shown
+image: ../../images/talks/bergen.jpg
+image-alt: "Historic wooden houses of Bryggen in Bergen"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+This talk looked at information effects in consumer choices for sustainable food. It was part of the session *Choice modeling and environmental preferences*, chaired by Wojciech Zawadzki.
+
+On the same day, I was the discussant for the paper *Anchoring and Cost Vector Design in Discrete Choice Experiments*.
+
+It was my first time attending EAERE in person. I enjoyed the conference very much, and also the workshop on non-market valuation that followed it.
+
+::: {.photo-credit}
+Preview photo: [Bryggen, Bergen, Noruega, 2019-09-08, DD 115-117 PAN](https://commons.wikimedia.org/wiki/File:Bryggen,_Bergen,_Noruega,_2019-09-08,_DD_115-117_PAN.jpg) by Diego Delso, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons (resized and cropped).
+:::
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

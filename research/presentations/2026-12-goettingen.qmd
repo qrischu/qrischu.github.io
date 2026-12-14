@@ -1,0 +1,26 @@
+---
+title: "Q-methodology as a tool for understanding stakeholder subjectivity in landscape research"
+author: Christoph Schulze
+event: "International workshop: Transdisciplinary methodologies for working landscape resilience"
+location: "Göttingen, Germany"
+when: "30 November – 4 December 2026"
+date: 2026-12-01   # used for sorting; only month and year are shown
+image: ../../blog/fifth-post/gottingen.png
+image-alt: "Station sign in Göttingen"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I presented Q-methodology as a tool for understanding stakeholder subjectivity in landscape research. The talk combined a critical review of the literature with an application of the method. The workshop at the University of Göttingen brought together about 20 participants. Elena Velado Alonso invited me to bring social science expertise to the group. Many thanks for that!
+
+Read more in the [blog post](../../blog/fifth-post/index.qmd) about the workshop.
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

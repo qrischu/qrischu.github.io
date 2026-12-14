@@ -1,0 +1,20 @@
+---
+title: "Tailor-made agri-environmental program design based on stakeholders' attitudinal profiles"
+author:
+  - Christoph Schulze
+  - Bettina Matzdorf
+event: "3rd Ecosystem Services Partnership Europe conference"
+location: "Tartu, Estonia (online)"
+when: "7 June 2021"
+date: 2021-06-07   # used for sorting; only month and year are shown
+image: ../../images/talks/online.svg
+image-alt: "Online"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I presented a Q-methodology study with 25 people from Brandenburg on how stakeholders' attitudinal profiles can inform the design of agri-environmental programs. The talk was part of the session *In search of policy instruments for ecosystems conservation: a decision-tree approach to PES, REDD+ and Biodiversity Offsets practices*.
+
+A related paper is published in [Q Open](https://doi.org/10.1093/qopen/qoad001).

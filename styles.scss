@@ -22,3 +22,58 @@ $font-size-root: 17px;
   width: 100%;
   object-fit: contain;
 }
+
+/*-- scss:rules --*/
+
+.pub {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid #dee2e6;
+}
+.pub:last-child { border-bottom: 1px solid #dee2e6; }
+.pub-year { font-size: 1.3rem; font-weight: 700; color: $link-color; }
+.pub-title { font-size: 1.1rem; font-weight: 600; line-height: 1.35; }
+.pub-journal { font-style: italic; color: #6c757d; margin-top: .25rem; }
+.pub-authors { font-size: .9rem; margin-top: .25rem; }
+.pub-btn {
+  display: inline-block;
+  margin-top: .6rem;
+  padding: .15rem .75rem;
+  border: 1px solid $link-color;
+  border-radius: 999px;
+  font-size: .8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.pub-btn:hover { background: $link-color; color: #fff; }
+
+/* Presentation cards: hide the "event"/"location" labels, left-align */
+#listing-presentations-list {
+  .thumbnail-image { padding: 0 !important; height: 130px !important; object-fit: cover; }
+  .card-title { font-size: 1rem; font-weight: 600; }
+  .card-attribution { justify-content: flex-start; margin: 0; }
+  .card-other-values { margin: .25rem 0 0; }
+  .card-other-values td { display: block; padding: 0; }
+  .card-other-values td:first-child { display: none; }
+}
+
+/* Section heading with an "All ..." button on the right */
+.section-head, .section-head > section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+}
+.section-head { margin: 2rem 0 1rem; }
+.section-head h2 { margin: 0; padding: 0; border: 0; }
+.section-head p { margin: 0; white-space: nowrap; }
+.section-head .pub-btn { margin-top: 0; }
+
+/* Embedded slides on the individual presentation pages */
+.slides { width: 100%; aspect-ratio: 4 / 3; border: 1px solid #dee2e6; }
+
+/* Photo credits on the presentation pages */
+.photo-credit { margin-top: 2.5rem; font-size: .75rem; color: #6c757d; }

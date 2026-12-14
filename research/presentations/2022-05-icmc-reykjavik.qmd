@@ -1,0 +1,41 @@
+---
+title: "Bid-vector and elicitation format effects in incentive-compatible contingent valuation"
+author:
+  - Christoph Schulze
+  - Julian Sagebiel
+  - Jens Rommel
+  - Bettina Matzdorf
+  - Katarzyna Zagórska
+  - Wojciech Zawadzki
+  - Mikołaj Czajkowski
+event: "7th International Choice Modelling Conference"
+location: "Reykjavik, Iceland"
+when: "24 May 2022"
+date: 2022-05-24   # used for sorting; only month and year are shown
+image: ../../images/talks/reykjavik.jpg
+image-alt: "Pond and houses in Reykjavik"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I presented our work on bid vector and elicitation format effects in incentive-compatible contingent valuation.
+
+I was also a co-author of the paper *Does accounting for discrete-continuous choices matter? A case study of farmers' preferences for practice- vs. result-based agri-environmental-climate measures*, presented at the same conference.
+
+This was a new and very specialised crowd of choice modellers for me.
+
+The paper is published in the [Journal of Environmental Economics and Management](https://doi.org/10.1016/j.jeem.2026.103410).
+
+::: {.photo-credit}
+Preview photo: [20190623 LakeGarden 8414 (48464601807)](https://commons.wikimedia.org/wiki/File:20190623_LakeGarden_8414_%2848464601807%29.jpg) by Ray Swi-hymn from Sijhih-Taipei, Taiwan, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), via Wikimedia Commons (resized and cropped).
+:::
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

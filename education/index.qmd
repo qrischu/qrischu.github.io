@@ -1,6 +1,6 @@
 ---
 title: Education
-image: ../images/field_red.png
+image: ../images/field_web.jpg
 about: # https://quarto.org/docs/websites/website-about.html
   template: marquee
 ---

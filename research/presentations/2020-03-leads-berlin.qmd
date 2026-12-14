@@ -1,0 +1,28 @@
+---
+title: "The opportunity cost of delaying climate action: Peatland restoration and resilience to climate change"
+author:
+  - Klaus Glenk
+  - Michela Faccioli
+  - Julia Martin-Ortega
+  - Christoph Schulze
+  - Jacqueline Potts
+event: "Leibniz Environment and Development Symposium (LEADS)"
+location: "Berlin, Germany"
+when: "9–10 March 2020"
+date: 2020-03-09   # used for sorting; only month and year are shown
+image: ../../images/talks/berlin.jpg
+image-alt: "Government district in Berlin at night"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I presented our work on the opportunity cost of delaying climate action, using the example of peatland restoration. At the symposium, early career researchers discuss papers that are close to submission.
+
+The paper was later published in [Global Environmental Change](https://doi.org/10.1016/j.gloenvcha.2021.102323).
+
+::: {.photo-credit}
+Preview photo: [Regierungsviertel, Berlin-Mitte, 170325, ako](https://commons.wikimedia.org/wiki/File:Regierungsviertel,_Berlin-Mitte,_170325,_ako.jpg) by Ansgar Koreng, [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en), via Wikimedia Commons (resized and cropped).
+:::
+

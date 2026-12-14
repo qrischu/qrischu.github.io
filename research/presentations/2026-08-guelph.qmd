@@ -1,0 +1,28 @@
+---
+title: "Farmer Behavior in Agri-Environmental Contract Design"
+author: Christoph Schulze
+event: "Research visit, University of Guelph"
+location: "Guelph, Canada"
+when: "August 2026"
+date: 2026-08-10   # used for sorting; only month and year are shown
+image: ../../blog/first-post/pres_web.jpg
+image-alt: "Talk in a seminar room at the University of Guelph"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I gave this talk on farmer behavior in agri-environmental contract design during a research visit to the University of Guelph, hosted by Tongzhe Li (FARE Lab).
+
+The short research stay was a chance to exchange experiences with farmer experiments in Canada and Europe.
+
+Read more in the [blog post](../../blog/first-post/index.qmd) about the research visit.
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

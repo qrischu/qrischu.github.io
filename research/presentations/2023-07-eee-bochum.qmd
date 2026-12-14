@@ -1,0 +1,37 @@
+---
+title: "Learning about German farmers' willingness to cooperate from public goods games and expert predictions"
+author:
+  - Jens Rommel
+  - Christoph Schulze
+  - Bettina Matzdorf
+  - Julian Sagebiel
+  - Vera Wechner
+event: "8th Workshop on Experimental Economics for the Environment"
+location: "Bochum, Germany"
+when: "July 2023"
+date: 2023-07-13   # used for sorting; only month and year are shown
+image: ../../images/talks/bochum.jpg
+image-alt: "Campus of Ruhr-Universität Bochum"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+This poster presented our study on German farmers' willingness to cooperate, based on public goods games with 358 farmers and predictions from 212 experts. The workshop, *Behavioral Change for a Sustainable World*, was hosted by Andreas Löschel at Ruhr-Universität Bochum.
+
+This was a new crowd for me, and it was very interesting to meet people from the experimental field.
+
+The paper is published in [Q Open](https://doi.org/10.1093/qopen/qoac023).
+
+::: {.photo-credit}
+Preview photo: [Bochum RUB TZR GB](https://commons.wikimedia.org/wiki/File:Bochum_RUB_TZR_GB.JPG) by Raenmaen, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons (resized and cropped).
+:::
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

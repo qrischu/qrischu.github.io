@@ -1,0 +1,38 @@
+---
+title: "Using farmers' ex ante preferences to design agri-environmental contracts: A systematic review"
+author:
+  - Christoph Schulze
+  - Katarzyna Zagórska
+  - Kati Häfner
+  - Olimpia Markiewicz
+  - Mikołaj Czajkowski
+  - Bettina Matzdorf
+event: "98th Annual Conference of the Agricultural Economics Society"
+location: "Edinburgh, Scotland"
+when: "19 March 2024"
+date: 2024-03-19   # used for sorting; only month and year are shown
+image: ../../images/talks/edinburgh.jpg
+image-alt: "View of Calton Hill in Edinburgh"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I presented our systematic review of 127 choice experiment studies on farmers' ex ante preferences for agri-environmental contracts. The talk was part of the session *Farmers Preferences II*, chaired by Laure Kuhfuss.
+
+It was a very nice conference and a good opportunity to meet the editors of the *Journal of Agricultural Economics*.
+
+The paper is published in the [Journal of Agricultural Economics](https://doi.org/10.1111/1477-9552.12570).
+
+::: {.photo-credit}
+Preview photo: [Edinburgh Calton Hill from Salisbury Crags 20211019](https://commons.wikimedia.org/wiki/File:Edinburgh_Calton_Hill_from_Salisbury_Crags_20211019.jpg) by Daniel Kraft, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons (resized and cropped).
+:::
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

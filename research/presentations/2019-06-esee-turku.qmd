@@ -1,0 +1,30 @@
+---
+title: "Stated preferences to assess farmers' contract preferences for design of Payments for Ecosystem Services schemes: A systematic review"
+author: Christoph Schulze
+event: "13th International Conference of the European Society for Ecological Economics"
+location: "Turku, Finland"
+when: "18–21 June 2019"
+date: 2019-06-18   # used for sorting; only month and year are shown
+image: ../../images/talks/turku.jpg
+image-alt: "Aura river and cathedral in Turku"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I presented a systematic literature review of choice experiments on farmers' contract preferences and what they mean for the design of Payments for Ecosystem Services schemes. The conference took place at the University of Turku.
+
+This was my first conference of my academic career and thus very exciting. 
+
+::: {.photo-credit}
+Preview photo: [Turku Cathedral Park 2020](https://commons.wikimedia.org/wiki/File:Turku_Cathedral_Park_2020.jpg) by Ninara, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons (resized and cropped).
+:::
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

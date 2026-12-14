@@ -1,7 +1,7 @@
 ---
 title: "Christoph Schulze"
 subtitle: "Agricultural Economics | Environmental Governance | Behavioural Experiments"
-image: images/profile.jpg
+image: images/profile_web.jpg
 about: # https://quarto.org/docs/websites/website-about.html
   template: trestles
   image-shape: round

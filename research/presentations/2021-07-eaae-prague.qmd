@@ -1,0 +1,16 @@
+---
+title: "Using Q methodology in the design of Discrete Choice Experiments"
+author: Christoph Schulze
+event: "REECAP pre-congress symposium, 16th Congress of the European Association of Agricultural Economists"
+location: "Online"
+when: "19 July 2021"
+date: 2021-07-19   # used for sorting; only month and year are shown
+image: ../../images/talks/online.svg
+image-alt: "Online"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I presented how Q methodology can be used in the design of discrete choice experiments. The talk was part of the REECAP symposium held before the 16th EAAE Congress, with a keynote by Karen Macours. The congress was planned for Prague and took place online.

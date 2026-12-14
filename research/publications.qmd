@@ -1,0 +1,12 @@
+---
+title: Publications
+listing:
+  id: publications-list
+  template: publications.ejs
+  contents: publications.yml
+  sort: false
+  page-size: 200   # show everything on one page
+---
+
+::: {#publications-list}
+:::

@@ -1,0 +1,34 @@
+---
+title: "Private or Public? Farmer Preferences and Identities in Agri-Environmental Contract Implementation"
+author:
+  - Christoph Schulze
+  - Klaus Glenk
+  - Julian Sagebiel
+  - Bettina Matzdorf
+event: "7th REECAP Annual Meeting"
+location: "Leipzig, Germany"
+when: "3 June 2025"
+date: 2025-06-03   # used for sorting; only month and year are shown
+image: ../../images/talks/leipzig.jpg
+image-alt: "Paulinum at Augustusplatz in Leipzig"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I presented a choice experiment with 366 German grassland farmers on their preferences and identities in the adoption of privately financed agri-environmental climate measures. The talk was part of the track *Applications of experimental methods to agricultural and agri-environmental themes* at the annual meeting of the Research Network on Economic Experiments for the CAP (REECAP), held at iDiv.
+
+The paper is published in the [Journal of Agricultural Economics](https://doi.org/10.1111/1477-9552.70011).
+
+::: {.photo-credit}
+Preview photo: [Leipzig - Augustusplatz - Paulinum 01 ies](https://commons.wikimedia.org/wiki/File:Leipzig_-_Augustusplatz_-_Paulinum_01_ies.jpg) by Frank Vincentz, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons (resized and cropped).
+:::
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

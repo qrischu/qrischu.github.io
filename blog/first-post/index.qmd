@@ -3,7 +3,7 @@ title: "CBEAR meets REECAP"
 description: "Research visit at University of Guelph"
 author: "Chris"
 date: "08/13/2026"
-image: "pres.jpg"
+image: "pres_web.jpg"
 categories:
   - Research
   - Auctions

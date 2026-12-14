@@ -1,0 +1,32 @@
+---
+title: "The opportunity cost of delaying climate action: Peatland restoration and resilience to climate change"
+author:
+  - Klaus Glenk
+  - Michela Faccioli
+  - Julia Martin-Ortega
+  - Christoph Schulze
+  - Jacqueline Potts
+event: "Economics of Biodiversity Conservation under Climate Change"
+location: "Cottbus, Germany (online)"
+when: "17–18 March 2020"
+date: 2020-03-17   # used for sorting; only month and year are shown
+image: ../../images/talks/online.svg
+image-alt: "Online"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I presented our work on the opportunity cost of delaying climate action, based on a survey of 1,377 people in Scotland about peatland restoration. The international workshop was organised by the EcoClimb project at BTU Cottbus-Senftenberg and moved online because of COVID-19. Amy Ando gave a great keynote.
+
+The paper was later published in [Global Environmental Change](https://doi.org/10.1016/j.gloenvcha.2021.102323).
+
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

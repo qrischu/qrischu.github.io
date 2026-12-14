@@ -1,0 +1,28 @@
+---
+title: "Agri-environmental Policy Supported by Food Labels – Are Consumers Willing to Pay for Biodiversity Friendly Credentials?"
+author: Christoph Schulze
+event: "17th Congress of the European Association of Agricultural Economists"
+location: "Rennes, France"
+when: "August 2023"
+date: 2023-08-29   # used for sorting; only month and year are shown
+image: ../../images/talks/rennes.jpg
+image-alt: "Cloister of the Couvent des Jacobins in Rennes"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+This talk asked whether consumers are willing to pay for biodiversity-friendly credentials, and so whether food labels can support agri-environmental policy. The work was part of the [Contracts2.0](https://www.project-contracts20.eu/) project.
+
+::: {.photo-credit}
+Preview photo: [Rennes - Cloître couvent des Jacobins (avr 2023)](https://commons.wikimedia.org/wiki/File:Rennes_-_Clo%C3%AEtre_couvent_des_Jacobins_%28avr_2023%29.jpg) by Sebleouf, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons (resized and cropped).
+:::
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

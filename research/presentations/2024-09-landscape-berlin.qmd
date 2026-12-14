@@ -1,0 +1,36 @@
+---
+title: "Exploring farmer preferences and identities in the adoption of privately financed agri-environmental climate measures"
+author:
+  - Christoph Schulze
+  - Klaus Glenk
+  - Julian Sagebiel
+  - Bettina Matzdorf
+event: "Landscape 2024 conference"
+location: "Berlin, Germany"
+when: "18 September 2024"
+date: 2024-09-18   # used for sorting; only month and year are shown
+image: ../../images/talks/adlershof.jpg
+image-alt: "Campus in Berlin-Adlershof"
+---
+
+**{{< meta event >}}**, {{< meta location >}}, {{< meta when >}}
+
+## About this talk
+
+I presented a choice experiment on farmer preferences and identities in the adoption of privately financed agri-environmental climate measures. The theme of the conference, organised by ZALF and Humboldt-Universität zu Berlin, was *Agroecosystems in Transformation*.
+
+The conference was very well organised, with interesting masterclasses and sessions.
+
+The paper is published in the [Journal of Agricultural Economics](https://doi.org/10.1111/1477-9552.70011).
+
+::: {.photo-credit}
+Preview photo: [Trudelturm Berlin Adlershof 2023-07-29 6](https://commons.wikimedia.org/wiki/File:Trudelturm_Berlin_Adlershof_2023-07-29_6.jpg) by Z thomas, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons (resized and cropped).
+:::
+
+<!-- To show your slides: save the PDF in the assets folder, move the two lines below
+     out of this comment and adjust the file name.
+
+## Slides
+
+<iframe class="slides" src="../../assets/my-slides.pdf" title="Slides"></iframe>
+-->

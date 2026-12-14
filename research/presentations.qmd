@@ -1,0 +1,15 @@
+---
+title: Presentations
+listing:
+  id: presentations-list
+  contents: "presentations/*.qmd"
+  type: grid
+  grid-columns: 4
+  page-size: 200   # show everything on one page
+  sort: "date desc"
+  date-format: "MMM YYYY"
+  fields: [image, date, title, event, location]
+---
+
+::: {#presentations-list}
+:::

@@ -1,0 +1,19 @@
+```{=html}
+<div class="pub-list">
+<% for (const item of items) { %>
+  <article class="pub">
+    <div class="pub-year"><%= item.year %></div>
+    <div>
+      <div class="pub-title"><%= item.title %></div>
+      <div class="pub-journal"><%= item.journal %></div>
+      <% if (item.authors) { %>
+      <div class="pub-authors"><%= item.authors.replace("Schulze, C.", "<strong>Schulze, C.</strong>") %></div>
+      <% } %>
+      <% if (item.doi) { %>
+      <a class="pub-btn" href="https://doi.org/<%= item.doi %>" target="_blank" rel="noopener">DOI</a>
+      <% } %>
+    </div>
+  </article>
+<% } %>
+</div>
+```
