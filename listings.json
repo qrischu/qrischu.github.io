@@ -1,5 +1,36 @@
 [
   {
+    "listing": "/research/publications.html",
+    "items": []
+  },
+  {
+    "listing": "/research/index.html",
+    "items": [
+      "/research/presentations/2026-12-goettingen.html",
+      "/research/presentations/2026-08-guelph.html",
+      "/research/presentations/2026-03-aes-oxford.html",
+      "/research/presentations/2025-08-eaae-bonn.html",
+      "/research/presentations/2025-06-eaere-bergen.html",
+      "/research/presentations/2025-06-reecap-leipzig.html",
+      "/research/presentations/2024-09-reecap-cordoba.html",
+      "/research/presentations/2024-09-landscape-berlin.html",
+      "/research/presentations/2024-03-aes-edinburgh.html",
+      "/research/presentations/2023-09-reecap-warsaw.html",
+      "/research/presentations/2023-08-eaae-rennes.html",
+      "/research/presentations/2023-07-eee-bochum.html",
+      "/research/presentations/2022-09-eaae-zagreb.html",
+      "/research/presentations/2022-06-reecap-uppsala.html",
+      "/research/presentations/2022-05-icmc-reykjavik.html",
+      "/research/presentations/2021-09-voew-siggen.html",
+      "/research/presentations/2021-07-eaae-prague.html",
+      "/research/presentations/2021-06-esp-tartu.html",
+      "/research/presentations/2020-03-biodiversity-cottbus.html",
+      "/research/presentations/2020-03-leads-berlin.html",
+      "/research/presentations/2019-10-esp-hannover.html",
+      "/research/presentations/2019-06-esee-turku.html"
+    ]
+  },
+  {
     "listing": "/blog/index.html",
     "items": [
       "/blog/fifth-post/index.html",
@@ -12,5 +43,32 @@
   {
     "listing": "/projects/index.html",
     "items": []
+  },
+  {
+    "listing": "/research/presentations.html",
+    "items": [
+      "/research/presentations/2026-12-goettingen.html",
+      "/research/presentations/2026-08-guelph.html",
+      "/research/presentations/2026-03-aes-oxford.html",
+      "/research/presentations/2025-08-eaae-bonn.html",
+      "/research/presentations/2025-06-eaere-bergen.html",
+      "/research/presentations/2025-06-reecap-leipzig.html",
+      "/research/presentations/2024-09-reecap-cordoba.html",
+      "/research/presentations/2024-09-landscape-berlin.html",
+      "/research/presentations/2024-03-aes-edinburgh.html",
+      "/research/presentations/2023-09-reecap-warsaw.html",
+      "/research/presentations/2023-08-eaae-rennes.html",
+      "/research/presentations/2023-07-eee-bochum.html",
+      "/research/presentations/2022-09-eaae-zagreb.html",
+      "/research/presentations/2022-06-reecap-uppsala.html",
+      "/research/presentations/2022-05-icmc-reykjavik.html",
+      "/research/presentations/2021-09-voew-siggen.html",
+      "/research/presentations/2021-07-eaae-prague.html",
+      "/research/presentations/2021-06-esp-tartu.html",
+      "/research/presentations/2020-03-biodiversity-cottbus.html",
+      "/research/presentations/2020-03-leads-berlin.html",
+      "/research/presentations/2019-10-esp-hannover.html",
+      "/research/presentations/2019-06-esee-turku.html"
+    ]
   }
 ]

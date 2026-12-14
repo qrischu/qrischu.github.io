@@ -14,25 +14,186 @@
     "text": "This page collects resources I’ve found useful in my own research, most of which centres on Discrete Choice Experiments and Q-methodology. Materials here are organised around these two methods.\n\n\nA few resources that make it easier to get started with a Q-study:\n\nTo collect data online, Aproxima offers a neat, free tool for running a Q-sort.\nFor analysis, Aiora Zabala’s R package qmethod covers the full workflow from data import to factor rotation.\nIf you’re not familiar with R, the same author also provides a Shiny app version of qmethod with a graphical interface.\nTo understand what the code is actually doing, I recommend the qmethod Cookbook, or a little more humbly an annotated example file I put together myself."
   },
   {
+    "objectID": "research/publications.html",
+    "href": "research/publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "2026\n    \n      A Pre-Registration Template for Transparent Choice Experiment Research\n      Q Open\n      \n      Sagebiel, J., Schulze, C., & Rommel, J.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2026\n    \n      Convergent Validity in Incentive-Compatible Contingent Valuation: Bid-vector and elicitation format effects\n      Journal of Environmental Economics and Management\n      \n      Zawadzki, W., Czajkowski, M., Rommel, J., Sagebiel, J., & Schulze, C.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2026\n    \n      Volumetric choice experiments and welfare measures in a subsidy-driven context\n      Resource and Energy Economics\n      \n      Budziński, W., Czajkowski, M., Le Clec’h, S., Markiewicz, O., Matzdorf, B., Opatrný, M., Rommel, J., Sagebiel, J., Schulze, C., Ščasný, M., van Bussel, L., Zagórska, K., & Zawadzki, W.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2026\n    \n      Weak pulse: a Q-methodology study of stakeholder viewpoints on barriers in European food legume value chains\n      Food Policy\n      \n      Rønn, T. H., Schulze, C., Czajkowski, M., Matzdorf, B., Moreno-Pérez, O. M., Olsen, S. B., Termansen, M., & Zawadzki, W.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2026\n    \n      Private or Public? Farmer Preferences and Identities in Agri-Environmental Contract Implementation\n      Journal of Agricultural Economics\n      \n      Schulze, C., Glenk, K., Sagebiel, J., & Matzdorf, B.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2025\n    \n      Farmers’ views on the institutional design of agri-environmental collectives: a case study in Brandenburg, Germany\n      Journal of Environmental Planning and Management\n      \n      Moroder, A., Reichenspurner, M., Erismann, C., Schulze, C., & Matzdorf, B.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2025\n    \n      Multi-country perspectives on best practices and barriers to preference elicitation lab-in-the-field experiments with farmers\n      Applied Economic Perspectives and Policy\n      \n      Baaken, M. C., Kuhfuss, L., Bougherara, D., Czajkowski, M., Rodriguez-Entrena, M., Höhler, J., Lagerkvist, C.-J., Paparella, A., Quendler, E., Rommel, J., Sagebiel, J., Schulze, C., Šumrada, T., Tensi, A. F., Thoyer, S., Vecchio, R., & Zagórska, K.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2024\n    \n      Attitudes of political-administrative decision makers towards the implementation of nature-based solutions in water management–a case study on a hypothetical constructed wetland in the Tárcoles River basin\n      Ecosystems and People\n      \n      Pätzke, F., Schulze, C., Hack, J., Castro-Arce, K., Neumann, V. A., & Schröter, B.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2024\n    \n      Between farms and forks: Food industry perspectives on the future of EU food labelling\n      Ecological Economics\n      \n      Schulze, C., Matzdorf, B., Rommel, J., Czajkowski, M., García-Llorente, M., Gutiérrez-Briceño, I., Larsson, L., Zagórska, K., & Zawadzki, W.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2023\n    \n      Using farmers’ ex ante preferences to design agri-environmental contracts: A systematic review\n      Journal of Agricultural Economics\n      \n      Schulze, C., Zagórska, K., Häfner, K., Markiewicz, O., Czajkowski, M., & Matzdorf, B.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2023\n    \n      The institutional design of agri-environmental contracts-How stakeholder attitudes can inform policy making\n      Q Open\n      \n      Schulze, C., & Matzdorf, B.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2022\n    \n      Farmers’ risk preferences in 11 European farming systems: A multi-country replication of Bocquého et al. (2014)\n      Applied Economic Perspectives and Policy\n      \n      Rommel, J., Sagebiel, J., Baaken, M. C., Barreiro-Hurlé, J., Bougherara, D., Cembalo, L., Cerjak, M., Čop, T., Czajkowski, M., Espinosa-Goded, M., Höhler, J., Kuhfuss, L., Lagerkvist, C.-J., Lapierre, M., Lefebvre, M., Matzdorf, B., Ott, E., Paparella, A., Quendler, E., Rodriguez-Entrena, M., Schulze, C., Šumrada, T., Tensi, A., Thoyer, S., Tomić Maksan, M., Vecchio, R., Willinger, M., & Zagórska, K.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2022\n    \n      Learning about German farmers’ willingness to cooperate from public goods games and expert predictions\n      Q Open\n      \n      Rommel, J., Schulze, C., Matzdorf, B., Sagebiel, J., & Wechner, V.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2022\n    \n      Participatory research in times of COVID-19 and beyond: Adjusting your methodological toolkits\n      One Earth\n      \n      Sattler, C., Rommel, J., Chen, C., García-Llorente, M., Gutiérrez-Briceño, I., Prager, K., Reyes, M. F., Schröter, B., Schulze, C., van Bussel, L. G. J., Loft, L., Matzdorf, B., & Kelemen, E.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2021\n    \n      Attitudes of administrative decision-makers towards nature-based solutions for flood risk management in Germany\n      Sustainability Science\n      \n      Tafel, L., Ott, E., Brillinger, M., Schulze, C., & Schröter, B.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2021\n    \n      The opportunity cost of delaying climate action: Peatland restoration and resilience to climate change\n      Global Environmental Change\n      \n      Glenk, K., Faccioli, M., Martin-Ortega, J., Schulze, C., & Potts, J.\n      \n      \n      DOI\n      \n    \n  \n\n  \n    2021\n    \n      Viewpoints on Cooperative Peatland Management: Expectations and Motives of Dutch Farmers\n      Land\n      \n      Norris, J., Matzdorf, B., Barghusen, R., Schulze, C., & van Gorcum, B.\n      \n      \n      DOI\n      \n    \n  \n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/presentations/2026-12-goettingen.html",
+    "href": "research/presentations/2026-12-goettingen.html",
+    "title": "Q-methodology as a tool for understanding stakeholder subjectivity in landscape research",
+    "section": "",
+    "text": "International workshop: Transdisciplinary methodologies for working landscape resilience, Göttingen, Germany, 30 November – 4 December 2026"
+  },
+  {
+    "objectID": "research/presentations/2026-12-goettingen.html#about-this-talk",
+    "href": "research/presentations/2026-12-goettingen.html#about-this-talk",
+    "title": "Q-methodology as a tool for understanding stakeholder subjectivity in landscape research",
+    "section": "About this talk",
+    "text": "About this talk\nI presented Q-methodology as a tool for understanding stakeholder subjectivity in landscape research. The talk combined a critical review of the literature with an application of the method. The workshop at the University of Göttingen brought together about 20 participants. Elena Velado Alonso invited me to bring social science expertise to the group. Many thanks for that!\nRead more in the blog post about the workshop."
+  },
+  {
+    "objectID": "research/presentations/2026-03-aes-oxford.html",
+    "href": "research/presentations/2026-03-aes-oxford.html",
+    "title": "Private or Public? Farmer Preferences and Identities in Agri-Environmental Contract Implementation",
+    "section": "",
+    "text": "100th Annual Conference of the Agricultural Economics Society, Oxford, UK, 25 March 2026"
+  },
+  {
+    "objectID": "research/presentations/2026-03-aes-oxford.html#about-this-talk",
+    "href": "research/presentations/2026-03-aes-oxford.html#about-this-talk",
+    "title": "Private or Public? Farmer Preferences and Identities in Agri-Environmental Contract Implementation",
+    "section": "About this talk",
+    "text": "About this talk\nThis talk was part of the session Farmers’ Preferences III, a joint session with Harold Robin Opdenbosch and Lukas Bonar Nainggolan on choice experiments that link preference analysis with farmer identities. I presented results from a labelled choice experiment with 366 German grassland farmers.\nThe train ride to Oxford was long but rewarding. The conference programme was stunning and everything was very well organised.\nThe paper is published in the Journal of Agricultural Economics.\n\nPreview photo: Front Quad, Wadham College by Honcques Laus, CC0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2025-06-reecap-leipzig.html",
+    "href": "research/presentations/2025-06-reecap-leipzig.html",
+    "title": "Private or Public? Farmer Preferences and Identities in Agri-Environmental Contract Implementation",
+    "section": "",
+    "text": "7th REECAP Annual Meeting, Leipzig, Germany, 3 June 2025"
+  },
+  {
+    "objectID": "research/presentations/2025-06-reecap-leipzig.html#about-this-talk",
+    "href": "research/presentations/2025-06-reecap-leipzig.html#about-this-talk",
+    "title": "Private or Public? Farmer Preferences and Identities in Agri-Environmental Contract Implementation",
+    "section": "About this talk",
+    "text": "About this talk\nI presented a choice experiment with 366 German grassland farmers on their preferences and identities in the adoption of privately financed agri-environmental climate measures. The talk was part of the track Applications of experimental methods to agricultural and agri-environmental themes at the annual meeting of the Research Network on Economic Experiments for the CAP (REECAP), held at iDiv.\nThe paper is published in the Journal of Agricultural Economics.\n\nPreview photo: Leipzig - Augustusplatz - Paulinum 01 ies by Frank Vincentz, CC BY-SA 3.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2024-09-reecap-cordoba.html",
+    "href": "research/presentations/2024-09-reecap-cordoba.html",
+    "title": "Exploring consumer information seeking in integrating agri-environmental and food policy",
+    "section": "",
+    "text": "6th REECAP Annual Meeting, Córdoba, Spain, 24 September 2024"
+  },
+  {
+    "objectID": "research/presentations/2024-09-reecap-cordoba.html#about-this-talk",
+    "href": "research/presentations/2024-09-reecap-cordoba.html#about-this-talk",
+    "title": "Exploring consumer information seeking in integrating agri-environmental and food policy",
+    "section": "About this talk",
+    "text": "About this talk\nI presented our work on consumer information seeking and how it can help to integrate agri-environmental and food policy. The talk was part of the annual meeting of the Research Network on Economic Experiments for the CAP (REECAP) at the University of Córdoba.\n\nPreview photo: Centro Histórico, 16.9 – 2023 – Córdoba, España by Jose María Ligero Loarte, CC BY-SA 4.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2024-03-aes-edinburgh.html",
+    "href": "research/presentations/2024-03-aes-edinburgh.html",
+    "title": "Using farmers’ ex ante preferences to design agri-environmental contracts: A systematic review",
+    "section": "",
+    "text": "98th Annual Conference of the Agricultural Economics Society, Edinburgh, Scotland, 19 March 2024"
+  },
+  {
+    "objectID": "research/presentations/2024-03-aes-edinburgh.html#about-this-talk",
+    "href": "research/presentations/2024-03-aes-edinburgh.html#about-this-talk",
+    "title": "Using farmers’ ex ante preferences to design agri-environmental contracts: A systematic review",
+    "section": "About this talk",
+    "text": "About this talk\nI presented our systematic review of 127 choice experiment studies on farmers’ ex ante preferences for agri-environmental contracts. The talk was part of the session Farmers Preferences II, chaired by Laure Kuhfuss.\nIt was a very nice conference and a good opportunity to meet the editors of the Journal of Agricultural Economics.\nThe paper is published in the Journal of Agricultural Economics.\n\nPreview photo: Edinburgh Calton Hill from Salisbury Crags 20211019 by Daniel Kraft, CC BY-SA 3.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2023-08-eaae-rennes.html",
+    "href": "research/presentations/2023-08-eaae-rennes.html",
+    "title": "Agri-environmental Policy Supported by Food Labels – Are Consumers Willing to Pay for Biodiversity Friendly Credentials?",
+    "section": "",
+    "text": "17th Congress of the European Association of Agricultural Economists, Rennes, France, August 2023"
+  },
+  {
+    "objectID": "research/presentations/2023-08-eaae-rennes.html#about-this-talk",
+    "href": "research/presentations/2023-08-eaae-rennes.html#about-this-talk",
+    "title": "Agri-environmental Policy Supported by Food Labels – Are Consumers Willing to Pay for Biodiversity Friendly Credentials?",
+    "section": "About this talk",
+    "text": "About this talk\nThis talk asked whether consumers are willing to pay for biodiversity-friendly credentials, and so whether food labels can support agri-environmental policy. The work was part of the Contracts2.0 project.\n\nPreview photo: Rennes - Cloître couvent des Jacobins (avr 2023) by Sebleouf, CC BY-SA 4.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2022-09-eaae-zagreb.html",
+    "href": "research/presentations/2022-09-eaae-zagreb.html",
+    "title": "Consumer preferences with exogenous and endogenous information treatment: Willingness to pay for biodiversity-friendly labels on milk and flour in six EU countries",
+    "section": "",
+    "text": "183rd EAAE seminar, Zagreb, Croatia, 8–9 September 2022"
+  },
+  {
+    "objectID": "research/presentations/2022-09-eaae-zagreb.html#about-this-talk",
+    "href": "research/presentations/2022-09-eaae-zagreb.html#about-this-talk",
+    "title": "Consumer preferences with exogenous and endogenous information treatment: Willingness to pay for biodiversity-friendly labels on milk and flour in six EU countries",
+    "section": "About this talk",
+    "text": "About this talk\nI presented a choice experiment on how information affects consumers’ food choices, in this case biodiversity-friendly labels on milk and flour. About 12,000 respondents took part in Germany, Poland, the Netherlands, Hungary, Spain and Sweden. The theme of the seminar was Experimental and Behavioural Economics Research in Agri-Food and the Environment.\nThere were nice sessions and a good opportunity to meet the journal editor of Q Open.\n\nPreview photo: Estatua de Ban Jelacic, Zagreb, Croacia, 2014-04-20, DD 03 by Diego Delso, CC BY-SA 3.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2022-05-icmc-reykjavik.html",
+    "href": "research/presentations/2022-05-icmc-reykjavik.html",
+    "title": "Bid-vector and elicitation format effects in incentive-compatible contingent valuation",
+    "section": "",
+    "text": "7th International Choice Modelling Conference, Reykjavik, Iceland, 24 May 2022"
+  },
+  {
+    "objectID": "research/presentations/2022-05-icmc-reykjavik.html#about-this-talk",
+    "href": "research/presentations/2022-05-icmc-reykjavik.html#about-this-talk",
+    "title": "Bid-vector and elicitation format effects in incentive-compatible contingent valuation",
+    "section": "About this talk",
+    "text": "About this talk\nI presented our work on bid vector and elicitation format effects in incentive-compatible contingent valuation.\nI was also a co-author of the paper Does accounting for discrete-continuous choices matter? A case study of farmers’ preferences for practice- vs. result-based agri-environmental-climate measures, presented at the same conference.\nThis was a new and very specialised crowd of choice modellers for me.\nThe paper is published in the Journal of Environmental Economics and Management.\n\nPreview photo: 20190623 LakeGarden 8414 (48464601807) by Ray Swi-hymn from Sijhih-Taipei, Taiwan, CC BY-SA 2.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2021-07-eaae-prague.html",
+    "href": "research/presentations/2021-07-eaae-prague.html",
+    "title": "Using Q methodology in the design of Discrete Choice Experiments",
+    "section": "",
+    "text": "REECAP pre-congress symposium, 16th Congress of the European Association of Agricultural Economists, Online, 19 July 2021"
+  },
+  {
+    "objectID": "research/presentations/2021-07-eaae-prague.html#about-this-talk",
+    "href": "research/presentations/2021-07-eaae-prague.html#about-this-talk",
+    "title": "Using Q methodology in the design of Discrete Choice Experiments",
+    "section": "About this talk",
+    "text": "About this talk\nI presented how Q methodology can be used in the design of discrete choice experiments. The talk was part of the REECAP symposium held before the 16th EAAE Congress, with a keynote by Karen Macours. The congress was planned for Prague and took place online."
+  },
+  {
+    "objectID": "research/presentations/2020-03-leads-berlin.html",
+    "href": "research/presentations/2020-03-leads-berlin.html",
+    "title": "The opportunity cost of delaying climate action: Peatland restoration and resilience to climate change",
+    "section": "",
+    "text": "Leibniz Environment and Development Symposium (LEADS), Berlin, Germany, 9–10 March 2020"
+  },
+  {
+    "objectID": "research/presentations/2020-03-leads-berlin.html#about-this-talk",
+    "href": "research/presentations/2020-03-leads-berlin.html#about-this-talk",
+    "title": "The opportunity cost of delaying climate action: Peatland restoration and resilience to climate change",
+    "section": "About this talk",
+    "text": "About this talk\nI presented our work on the opportunity cost of delaying climate action, using the example of peatland restoration. At the symposium, early career researchers discuss papers that are close to submission.\nThe paper was later published in Global Environmental Change.\n\nPreview photo: Regierungsviertel, Berlin-Mitte, 170325, ako by Ansgar Koreng, CC BY-SA 3.0 de, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2019-10-esp-hannover.html",
+    "href": "research/presentations/2019-10-esp-hannover.html",
+    "title": "Land managers’ attitudes towards privately financed Agri-Environmental Schemes",
+    "section": "",
+    "text": "10th World Conference of the Ecosystem Services Partnership, Hannover, Germany, 22 October 2019"
+  },
+  {
+    "objectID": "research/presentations/2019-10-esp-hannover.html#about-this-talk",
+    "href": "research/presentations/2019-10-esp-hannover.html#about-this-talk",
+    "title": "Land managers’ attitudes towards privately financed Agri-Environmental Schemes",
+    "section": "About this talk",
+    "text": "About this talk\nI presented a Q-methodology study on land managers’ attitudes towards privately financed agri-environmental schemes. The talk was part of the session Towards governance innovations for ES provision: Legal aspects, economic instruments, and policy mixes.\nIn the same session, I was a co-author of Cheng Chen’s talk Payment for ecosystem services in an online-marketplace: The transaction cost for providing certified nature conservation project.\n\nPreview photo: Former Welfenschloss Leibniz Universitaet Hannover Am Welfengarten 1 Nordstadt Hannover Germany by Christian A. Schröder (ChristianSchd), CC BY-SA 4.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
     "objectID": "research/index.html",
     "href": "research/index.html",
-    "title": "Research & Publications",
+    "title": "Research",
     "section": "",
-    "text": "My research lies on the intersection of agricultural economics, environmental governance, and behavioural experiments.\n\n\nMy PhD research investigated farmer preferences for the institutional design of agri-environmental contracts. The dissertation can be found here."
+    "text": "My research lies on the intersection of agricultural economics, environmental governance, and behavioural experiments."
   },
   {
-    "objectID": "research/index.html#research",
-    "href": "research/index.html#research",
-    "title": "Research & Publications",
-    "section": "",
-    "text": "My research lies on the intersection of agricultural economics, environmental governance, and behavioural experiments.\n\n\nMy PhD research investigated farmer preferences for the institutional design of agri-environmental contracts. The dissertation can be found here."
+    "objectID": "research/index.html#recent-publications",
+    "href": "research/index.html#recent-publications",
+    "title": "Research",
+    "section": "Recent publications",
+    "text": "Recent publications\nAll publications"
   },
   {
-    "objectID": "research/index.html#publications",
-    "href": "research/index.html#publications",
-    "title": "Research & Publications",
-    "section": "Publications",
-    "text": "Publications\nSagebiel, J., Schulze, C., & Rommel, J. (2026). A Pre-Registration Template for Transparent Choice Experiment Research. Q Open, qoag026.\nZawadzki, W., Czajkowski, M., Rommel, J., Sagebiel, J., & Schulze, C. (2026). Convergent Validity in Incentive-Compatible Contingent Valuation: Bid-vector and elicitation format effects. Journal of Environmental Economics and Management, 103410.\nBudziński, W., Czajkowski, M., Le Clec’h, S., Markiewicz, O., Matzdorf, B., Opatrný, M., … & Zawadzki, W. (2026). Volumetric choice experiments and welfare measures in a subsidy-driven context. Resource and Energy Economics, 101572.\nRønn, T. H., Schulze, C., Czajkowski, M., Matzdorf, B., Moreno-Pérez, O. M., Olsen, S. B., … & Zawadzki, W. (2026). Weak pulse: a Q-methodology study of stakeholder viewpoints on barriers in European food legume value chains. Food Policy, 139, 103033.\nSchulze, C., Glenk, K., Sagebiel, J., & Matzdorf, B. (2026). Private or Public? Farmer Preferences and Identities in Agri‐Environmental Contract Implementation. Journal of Agricultural Economics, 77(1), 107-129.\nMoroder, A., Reichenspurner, M., Erismann, C., Schulze, C., & Matzdorf, B. (2025). Farmers’ views on the institutional design of agri-environmental collectives: a case study in Brandenburg, Germany. Journal of Environmental Planning and Management, 1-29.\nBaaken, M. C., Kuhfuss, L., Bougherara, D., Czajkowski, M., Rodriguez‐Entrena, M., Höhler, J., … & Zagórska, K. (2025). Multi‐country perspectives on best practices and barriers to preference elicitation lab‐in‐the‐field experiments with farmers. Applied Economic Perspectives and Policy, 47(2), 723-746.\nPätzke, F., Schulze, C., Hack, J., Castro-Arce, K., Neumann, V. A., & Schröter, B. (2024). Attitudes of political-administrative decision makers towards the implementation of nature-based solutions in water management–a case study on a hypothetical constructed wetland in the Tárcoles River basin. Ecosystems and People, 20(1), 2339228.\nSchulze, C., Matzdorf, B., Rommel, J., Czajkowski, M., García-Llorente, M., Gutiérrez-Briceño, I., … & Zawadzki, W. (2024). Between farms and forks: Food industry perspectives on the future of EU food labelling. Ecological Economics, 217, 108066.\nSchulze, C., Zagórska, K., Häfner, K., Markiewicz, O., Czajkowski, M., & Matzdorf, B. (2023). Using farmers’ ex ante preferences to design agri‐environmental contracts: A systematic review. Journal of Agricultural Economics, 75(1), 44-83.\nSchulze, C., & Matzdorf, B. (2023). The institutional design of agri-environmental contracts-How stakeholder attitudes can inform policy making. Q Open, 3(1), qoad001.\nRommel, J., Sagebiel, J., Baaken, M. C., Barreiro‐Hurlé, J., Bougherara, D., Cembalo, L., … & Zagórska, K. (2022). Farmers’ risk preferences in 11 European farming systems: A multi‐country replication of Bocquého et al.(2014). Applied Economic Perspectives and Policy, 45(3), 1374-1399.\nRommel, J., Schulze, C., Matzdorf, B., Sagebiel, J., & Wechner, V. (2022). Learning about German farmers’ willingness to cooperate from public goods games and expert predictions. Q Open, 3(3), qoac023.\nSattler, C., Rommel, J., Chen, C., García-Llorente, M., Gutiérrez-Briceño, I., Prager, K., … & Kelemen, E. (2022). Participatory research in times of COVID-19 and beyond: Adjusting your methodological toolkits. One Earth, 5(1), 62-73.\nTafel, L., Ott, E., Brillinger, M., Schulze, C., & Schröter, B. (2021). Attitudes of administrative decision-makers towards nature-based solutions for flood risk management in Germany. Sustainability Science, 1-15.\nGlenk, K., Faccioli, M., Martin-Ortega, J., Schulze, C., & Potts, J. (2021). The opportunity cost of delaying climate action: Peatland restoration and resilience to climate change. Global Environmental Change, 70, 102323.\nNorris, J., Matzdorf, B., Barghusen, R., Schulze, C., & van Gorcum, B. (2021). Viewpoints on Cooperative Peatland Management: Expectations and Motives of Dutch Farmers. Land, 10(12), 1326."
+    "objectID": "research/index.html#recent-presentations",
+    "href": "research/index.html#recent-presentations",
+    "title": "Research",
+    "section": "Recent presentations",
+    "text": "Recent presentations\nAll presentations"
   },
   {
     "objectID": "index.html",
@@ -131,6 +292,167 @@
     "title": "Projects",
     "section": "",
     "text": "Visionary\n\n\n\nFood systems\n\nDiscrete Choice Experiments\n\nQ-methodology\n\nFactorial Survey Experiments\n\n\n\nVisionary (Horizon Europe, 2022-2026) studied behavioural drivers of the transition to sustainable food systems. I led the work package task investigating whether a governmental biodiversity label increases farmers’ willingness to adopt targeted conservation measures, via a Discrete Choice Experiment across four countries.\n\n\n\n\n\n\n\n\n\n\n\n\nContracts2.0\n\n\n\nDiscrete Choice Experiments\n\nPublic Goods Games\n\n\n\nContracts2.0 (Horizon 2020, 2019-2023) co-designed novel contract models for agri-environmental measures, combining results-based, collective, land tenure and value chain approaches across eleven innovation labs in nine European countries. I worked in the work package on ex-ante analysis of novel contracts, leading the task on consumer preferences for label-based approaches that bundle ecosystem service provision with agricultural products, studied through Discrete Choice Experiments in several European countries.\n\n\n\n\n\n\n\n\n\n\n\n\nAgoraNatura\n\n\n\nDiscrete Choice Experiments\n\n\n\nAgoraNatura (BMBF, 2016–2020) developed a web-based marketplace matching landowners offering privately financed conservation measures with buyers willing to pay for them. I worked in the sub-project on institutional analysis, studying farmers’ ex ante preferences for such contracts via a Discrete Choice Experiment.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/presentations/2019-06-esee-turku.html",
+    "href": "research/presentations/2019-06-esee-turku.html",
+    "title": "Stated preferences to assess farmers’ contract preferences for design of Payments for Ecosystem Services schemes: A systematic review",
+    "section": "",
+    "text": "13th International Conference of the European Society for Ecological Economics, Turku, Finland, 18–21 June 2019"
+  },
+  {
+    "objectID": "research/presentations/2019-06-esee-turku.html#about-this-talk",
+    "href": "research/presentations/2019-06-esee-turku.html#about-this-talk",
+    "title": "Stated preferences to assess farmers’ contract preferences for design of Payments for Ecosystem Services schemes: A systematic review",
+    "section": "About this talk",
+    "text": "About this talk\nI presented a systematic literature review of choice experiments on farmers’ contract preferences and what they mean for the design of Payments for Ecosystem Services schemes. The conference took place at the University of Turku.\nThis was my first conference of my academic career and thus very exciting.\n\nPreview photo: Turku Cathedral Park 2020 by Ninara, CC BY 2.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2020-03-biodiversity-cottbus.html",
+    "href": "research/presentations/2020-03-biodiversity-cottbus.html",
+    "title": "The opportunity cost of delaying climate action: Peatland restoration and resilience to climate change",
+    "section": "",
+    "text": "Economics of Biodiversity Conservation under Climate Change, Cottbus, Germany (online), 17–18 March 2020"
+  },
+  {
+    "objectID": "research/presentations/2020-03-biodiversity-cottbus.html#about-this-talk",
+    "href": "research/presentations/2020-03-biodiversity-cottbus.html#about-this-talk",
+    "title": "The opportunity cost of delaying climate action: Peatland restoration and resilience to climate change",
+    "section": "About this talk",
+    "text": "About this talk\nI presented our work on the opportunity cost of delaying climate action, based on a survey of 1,377 people in Scotland about peatland restoration. The international workshop was organised by the EcoClimb project at BTU Cottbus-Senftenberg and moved online because of COVID-19. Amy Ando gave a great keynote.\nThe paper was later published in Global Environmental Change."
+  },
+  {
+    "objectID": "research/presentations/2021-06-esp-tartu.html",
+    "href": "research/presentations/2021-06-esp-tartu.html",
+    "title": "Tailor-made agri-environmental program design based on stakeholders’ attitudinal profiles",
+    "section": "",
+    "text": "3rd Ecosystem Services Partnership Europe conference, Tartu, Estonia (online), 7 June 2021"
+  },
+  {
+    "objectID": "research/presentations/2021-06-esp-tartu.html#about-this-talk",
+    "href": "research/presentations/2021-06-esp-tartu.html#about-this-talk",
+    "title": "Tailor-made agri-environmental program design based on stakeholders’ attitudinal profiles",
+    "section": "About this talk",
+    "text": "About this talk\nI presented a Q-methodology study with 25 people from Brandenburg on how stakeholders’ attitudinal profiles can inform the design of agri-environmental programs. The talk was part of the session In search of policy instruments for ecosystems conservation: a decision-tree approach to PES, REDD+ and Biodiversity Offsets practices.\nA related paper is published in Q Open."
+  },
+  {
+    "objectID": "research/presentations/2021-09-voew-siggen.html",
+    "href": "research/presentations/2021-09-voew-siggen.html",
+    "title": "Private Mittel für öffentliche Leistungen?",
+    "section": "",
+    "text": "VÖW Sommerakademie 2021: Nachhaltige Landnutzung, Gut Siggen, Germany, 15–18 September 2021"
+  },
+  {
+    "objectID": "research/presentations/2021-09-voew-siggen.html#about-this-talk",
+    "href": "research/presentations/2021-09-voew-siggen.html#about-this-talk",
+    "title": "Private Mittel für öffentliche Leistungen?",
+    "section": "About this talk",
+    "text": "About this talk\nI presented AgoraNatura, an online marketplace for certified nature conservation projects. The talk was part of the VÖW Sommerakademie Nachhaltige Landnutzung: Zwischen wirtschaftlichen Rahmenbedingungen, agrarpolitischen Vorgaben und gesellschaftlichen Ansprüchen. It took place at the Seminarzentrum Gut Siggen in Schleswig-Holstein.\nIt was a very nice crowd of interdisciplinary young PhD researchers working on sustainable land use.\nA related article, Marktplatzsystem für Naturschutzmaßnahmen in der Landwirtschaft, appeared in Ökologisches Wirtschaften 36(4), 21-22 (2021).\n\nPreview photo: Gut Siggen, Ost-Holstein by Olaf Simons, CC BY-SA 3.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2022-06-reecap-uppsala.html",
+    "href": "research/presentations/2022-06-reecap-uppsala.html",
+    "title": "Risk effects on farmer participation in result based payments for agri-environmental schemes",
+    "section": "",
+    "text": "REECAP Annual Meeting, Uppsala, Sweden, 8–9 June 2022"
+  },
+  {
+    "objectID": "research/presentations/2022-06-reecap-uppsala.html#about-this-talk",
+    "href": "research/presentations/2022-06-reecap-uppsala.html#about-this-talk",
+    "title": "Risk effects on farmer participation in result based payments for agri-environmental schemes",
+    "section": "About this talk",
+    "text": "About this talk\nI presented a choice experiment with 350 farmers in Germany on how risk affects their participation in result-based payments for agri-environmental schemes. The annual meeting of the Research Network on Economic Experiments for the CAP (REECAP) took place at the Swedish University of Agricultural Sciences (SLU).\nI enjoyed the very well organised masterclass by Julian Sagebiel and the interesting sessions on discrete choice and factorial survey experiments.\n\nPreview photo: Fyrisån September 2024 01 by ArildV, CC BY-SA 4.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2023-07-eee-bochum.html",
+    "href": "research/presentations/2023-07-eee-bochum.html",
+    "title": "Learning about German farmers’ willingness to cooperate from public goods games and expert predictions",
+    "section": "",
+    "text": "8th Workshop on Experimental Economics for the Environment, Bochum, Germany, July 2023"
+  },
+  {
+    "objectID": "research/presentations/2023-07-eee-bochum.html#about-this-talk",
+    "href": "research/presentations/2023-07-eee-bochum.html#about-this-talk",
+    "title": "Learning about German farmers’ willingness to cooperate from public goods games and expert predictions",
+    "section": "About this talk",
+    "text": "About this talk\nThis poster presented our study on German farmers’ willingness to cooperate, based on public goods games with 358 farmers and predictions from 212 experts. The workshop, Behavioral Change for a Sustainable World, was hosted by Andreas Löschel at Ruhr-Universität Bochum.\nThis was a new crowd for me, and it was very interesting to meet people from the experimental field.\nThe paper is published in Q Open.\n\nPreview photo: Bochum RUB TZR GB by Raenmaen, CC BY-SA 3.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2023-09-reecap-warsaw.html",
+    "href": "research/presentations/2023-09-reecap-warsaw.html",
+    "title": "Using stated preference methods to investigate farmers’ preferences for agri-environmental contracts: a systematic review of the literature",
+    "section": "",
+    "text": "5th REECAP Annual Meeting, Warsaw, Poland, 26–28 September 2023"
+  },
+  {
+    "objectID": "research/presentations/2023-09-reecap-warsaw.html#about-this-talk",
+    "href": "research/presentations/2023-09-reecap-warsaw.html#about-this-talk",
+    "title": "Using stated preference methods to investigate farmers’ preferences for agri-environmental contracts: a systematic review of the literature",
+    "section": "About this talk",
+    "text": "About this talk\nI presented our systematic review of choice experiments on farmers’ preferences for agri-environmental contracts. The annual meeting of the Research Network on Economic Experiments for the CAP (REECAP) took place at the Faculty of Economic Sciences of the University of Warsaw.\nThe paper is published in the Journal of Agricultural Economics.\n\nPreview photo: Main Gate, University of Warsaw Main Campus, Warsaw, Poland, 2019, 01 by Chris Olszewski, CC BY-SA 4.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2024-09-landscape-berlin.html",
+    "href": "research/presentations/2024-09-landscape-berlin.html",
+    "title": "Exploring farmer preferences and identities in the adoption of privately financed agri-environmental climate measures",
+    "section": "",
+    "text": "Landscape 2024 conference, Berlin, Germany, 18 September 2024"
+  },
+  {
+    "objectID": "research/presentations/2024-09-landscape-berlin.html#about-this-talk",
+    "href": "research/presentations/2024-09-landscape-berlin.html#about-this-talk",
+    "title": "Exploring farmer preferences and identities in the adoption of privately financed agri-environmental climate measures",
+    "section": "About this talk",
+    "text": "About this talk\nI presented a choice experiment on farmer preferences and identities in the adoption of privately financed agri-environmental climate measures. The theme of the conference, organised by ZALF and Humboldt-Universität zu Berlin, was Agroecosystems in Transformation.\nThe conference was very well organised, with interesting masterclasses and sessions.\nThe paper is published in the Journal of Agricultural Economics.\n\nPreview photo: Trudelturm Berlin Adlershof 2023-07-29 6 by Z thomas, CC BY-SA 4.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2025-06-eaere-bergen.html",
+    "href": "research/presentations/2025-06-eaere-bergen.html",
+    "title": "Exploring consumer information seeking in integrating agri-environmental and food policy",
+    "section": "",
+    "text": "Annual Conference of the European Association of Environmental and Resource Economists, Bergen, Norway, 17 June 2025"
+  },
+  {
+    "objectID": "research/presentations/2025-06-eaere-bergen.html#about-this-talk",
+    "href": "research/presentations/2025-06-eaere-bergen.html#about-this-talk",
+    "title": "Exploring consumer information seeking in integrating agri-environmental and food policy",
+    "section": "About this talk",
+    "text": "About this talk\nThis talk looked at information effects in consumer choices for sustainable food. It was part of the session Choice modeling and environmental preferences, chaired by Wojciech Zawadzki.\nOn the same day, I was the discussant for the paper Anchoring and Cost Vector Design in Discrete Choice Experiments.\nIt was my first time attending EAERE in person. I enjoyed the conference very much, and also the workshop on non-market valuation that followed it.\n\nPreview photo: Bryggen, Bergen, Noruega, 2019-09-08, DD 115-117 PAN by Diego Delso, CC BY-SA 4.0, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2025-08-eaae-bonn.html",
+    "href": "research/presentations/2025-08-eaae-bonn.html",
+    "title": "Bid-vector and Elicitation Format Effects in Contingent Valuation: The Trade-off Between Incentive-compatibility and Behavioral Biases",
+    "section": "",
+    "text": "18th Congress of the European Association of Agricultural Economists, Bonn, Germany, 28 August 2025"
+  },
+  {
+    "objectID": "research/presentations/2025-08-eaae-bonn.html#about-this-talk",
+    "href": "research/presentations/2025-08-eaae-bonn.html#about-this-talk",
+    "title": "Bid-vector and Elicitation Format Effects in Contingent Valuation: The Trade-off Between Incentive-compatibility and Behavioral Biases",
+    "section": "About this talk",
+    "text": "About this talk\nI presented our contingent valuation paper on bid vector and elicitation format effects in the session Consumer Choice 8: Methodology in discrete choice experiments, which I also moderated.\nThe congress programme also included our paper Information (seeking) and Consumers’ Preferences for Sustainable Food Choices in the session Consumer Choice 7.\nThis was a very large conference with nice organised sessions. A personal highlight: Bettina Matzdorf and I received the best paper prize of the journal Q Open for our paper using Q methodology to identify stakeholder viewpoints that can inform agri-environmental contract design.\n\nPreview photo: Kurfürstliches Schloss Bonn at Night by Matthias Zepper, CC BY-SA 2.5, via Wikimedia Commons (resized and cropped)."
+  },
+  {
+    "objectID": "research/presentations/2026-08-guelph.html",
+    "href": "research/presentations/2026-08-guelph.html",
+    "title": "Farmer Behavior in Agri-Environmental Contract Design",
+    "section": "",
+    "text": "Research visit, University of Guelph, Guelph, Canada, August 2026"
+  },
+  {
+    "objectID": "research/presentations/2026-08-guelph.html#about-this-talk",
+    "href": "research/presentations/2026-08-guelph.html#about-this-talk",
+    "title": "Farmer Behavior in Agri-Environmental Contract Design",
+    "section": "About this talk",
+    "text": "About this talk\nI gave this talk on farmer behavior in agri-environmental contract design during a research visit to the University of Guelph, hosted by Tongzhe Li (FARE Lab).\nThe short research stay was a chance to exchange experiences with farmer experiments in Canada and Europe.\nRead more in the blog post about the research visit."
+  },
+  {
+    "objectID": "research/presentations.html",
+    "href": "research/presentations.html",
+    "title": "Presentations",
+    "section": "",
+    "text": "Q-methodology as a tool for understanding stakeholder subjectivity in landscape research\n\n\n\nDec 2026\n\n\n\n\n\n\nevent\n\n\nInternational workshop: Transdisciplinary methodologies for working landscape resilience\n\n\n\n\n\nlocation\n\n\nGöttingen, Germany\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFarmer Behavior in Agri-Environmental Contract Design\n\n\n\nAug 2026\n\n\n\n\n\n\nevent\n\n\nResearch visit, University of Guelph\n\n\n\n\n\nlocation\n\n\nGuelph, Canada\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrivate or Public? Farmer Preferences and Identities in Agri-Environmental Contract Implementation\n\n\n\nMar 2026\n\n\n\n\n\n\nevent\n\n\n100th Annual Conference of the Agricultural Economics Society\n\n\n\n\n\nlocation\n\n\nOxford, UK\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBid-vector and Elicitation Format Effects in Contingent Valuation: The Trade-off Between Incentive-compatibility and Behavioral Biases\n\n\n\nAug 2025\n\n\n\n\n\n\nevent\n\n\n18th Congress of the European Association of Agricultural Economists\n\n\n\n\n\nlocation\n\n\nBonn, Germany\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nExploring consumer information seeking in integrating agri-environmental and food policy\n\n\n\nJun 2025\n\n\n\n\n\n\nevent\n\n\nAnnual Conference of the European Association of Environmental and Resource Economists\n\n\n\n\n\nlocation\n\n\nBergen, Norway\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrivate or Public? Farmer Preferences and Identities in Agri-Environmental Contract Implementation\n\n\n\nJun 2025\n\n\n\n\n\n\nevent\n\n\n7th REECAP Annual Meeting\n\n\n\n\n\nlocation\n\n\nLeipzig, Germany\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nExploring consumer information seeking in integrating agri-environmental and food policy\n\n\n\nSep 2024\n\n\n\n\n\n\nevent\n\n\n6th REECAP Annual Meeting\n\n\n\n\n\nlocation\n\n\nCórdoba, Spain\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nExploring farmer preferences and identities in the adoption of privately financed agri-environmental climate measures\n\n\n\nSep 2024\n\n\n\n\n\n\nevent\n\n\nLandscape 2024 conference\n\n\n\n\n\nlocation\n\n\nBerlin, Germany\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUsing farmers’ ex ante preferences to design agri-environmental contracts: A systematic review\n\n\n\nMar 2024\n\n\n\n\n\n\nevent\n\n\n98th Annual Conference of the Agricultural Economics Society\n\n\n\n\n\nlocation\n\n\nEdinburgh, Scotland\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUsing stated preference methods to investigate farmers’ preferences for agri-environmental contracts: a systematic review of the literature\n\n\n\nSep 2023\n\n\n\n\n\n\nevent\n\n\n5th REECAP Annual Meeting\n\n\n\n\n\nlocation\n\n\nWarsaw, Poland\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAgri-environmental Policy Supported by Food Labels – Are Consumers Willing to Pay for Biodiversity Friendly Credentials?\n\n\n\nAug 2023\n\n\n\n\n\n\nevent\n\n\n17th Congress of the European Association of Agricultural Economists\n\n\n\n\n\nlocation\n\n\nRennes, France\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLearning about German farmers’ willingness to cooperate from public goods games and expert predictions\n\n\n\nJul 2023\n\n\n\n\n\n\nevent\n\n\n8th Workshop on Experimental Economics for the Environment\n\n\n\n\n\nlocation\n\n\nBochum, Germany\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nConsumer preferences with exogenous and endogenous information treatment: Willingness to pay for biodiversity-friendly labels on milk and flour in six EU countries\n\n\n\nSep 2022\n\n\n\n\n\n\nevent\n\n\n183rd EAAE seminar\n\n\n\n\n\nlocation\n\n\nZagreb, Croatia\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRisk effects on farmer participation in result based payments for agri-environmental schemes\n\n\n\nJun 2022\n\n\n\n\n\n\nevent\n\n\nREECAP Annual Meeting\n\n\n\n\n\nlocation\n\n\nUppsala, Sweden\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBid-vector and elicitation format effects in incentive-compatible contingent valuation\n\n\n\nMay 2022\n\n\n\n\n\n\nevent\n\n\n7th International Choice Modelling Conference\n\n\n\n\n\nlocation\n\n\nReykjavik, Iceland\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrivate Mittel für öffentliche Leistungen?\n\n\n\nSep 2021\n\n\n\n\n\n\nevent\n\n\nVÖW Sommerakademie 2021: Nachhaltige Landnutzung\n\n\n\n\n\nlocation\n\n\nGut Siggen, Germany\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUsing Q methodology in the design of Discrete Choice Experiments\n\n\n\nJul 2021\n\n\n\n\n\n\nevent\n\n\nREECAP pre-congress symposium, 16th Congress of the European Association of Agricultural Economists\n\n\n\n\n\nlocation\n\n\nOnline\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTailor-made agri-environmental program design based on stakeholders’ attitudinal profiles\n\n\n\nJun 2021\n\n\n\n\n\n\nevent\n\n\n3rd Ecosystem Services Partnership Europe conference\n\n\n\n\n\nlocation\n\n\nTartu, Estonia (online)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe opportunity cost of delaying climate action: Peatland restoration and resilience to climate change\n\n\n\nMar 2020\n\n\n\n\n\n\nevent\n\n\nEconomics of Biodiversity Conservation under Climate Change\n\n\n\n\n\nlocation\n\n\nCottbus, Germany (online)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe opportunity cost of delaying climate action: Peatland restoration and resilience to climate change\n\n\n\nMar 2020\n\n\n\n\n\n\nevent\n\n\nLeibniz Environment and Development Symposium (LEADS)\n\n\n\n\n\nlocation\n\n\nBerlin, Germany\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLand managers’ attitudes towards privately financed Agri-Environmental Schemes\n\n\n\nOct 2019\n\n\n\n\n\n\nevent\n\n\n10th World Conference of the Ecosystem Services Partnership\n\n\n\n\n\nlocation\n\n\nHannover, Germany\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nStated preferences to assess farmers’ contract preferences for design of Payments for Ecosystem Services schemes: A systematic review\n\n\n\nJun 2019\n\n\n\n\n\n\nevent\n\n\n13th International Conference of the European Society for Ecological Economics\n\n\n\n\n\nlocation\n\n\nTurku, Finland\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "teaching/index.html",

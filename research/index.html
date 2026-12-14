@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Research &amp; Publications – Home</title>
+<title>Research – Home</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -36,6 +36,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-listing/list.min.js"></script>
+<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
@@ -44,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8b32a7081b101326e3e6dc2ec8a195b9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-83f84ecb61024f496b01ed93c3b77d2a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -72,6 +74,64 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-publications-list .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-authors','listing-year','listing-journal','listing-details','listing-doi',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-title","listing-authors","listing-year","listing-journal","listing-details","listing-doi"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-publications-list'] = new List('listing-publications-list', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-presentations-list .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-date','listing-title','listing-event','listing-location',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      page: 18,
+    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-presentations-list'] = new List('listing-presentations-list', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
   .bi-orcid::before {
@@ -81,13 +141,40 @@ ul.task-list li input[type="checkbox"] {
   }
 </style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
-<meta property="og:title" content="Research &amp; Publications – Home">
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<meta property="og:title" content="Research – Home">
 <meta property="og:description" content="">
-<meta property="og:image" content="https://qrischu.github.io/images/bohne_cut_red.png">
+<meta property="og:image" content="https://qrischu.github.io/images/bohne_web.jpg">
 <meta property="og:site_name" content="Home">
-<meta property="og:image:height" content="1100">
-<meta property="og:image:width" content="3000">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -161,46 +248,226 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <div class="quarto-about-marquee">
   <div class="about-image-container">
-    <img src="../images/bohne_cut_red.png" class="about-image " style="width: 100%;">
+    <img src="../images/bohne_web.jpg" class="about-image " style="width: 100%;">
   </div>
   <div class="about-contents">
     <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Research &amp; Publications</h1>
+<h1 class="title">Research</h1>
 </div>
 <div class="quarto-title-meta">
   </div>
 </header> <main class="content" id="quarto-document-content">
-<section id="research" class="level2">
-<h2 data-anchor-id="research">Research</h2>
 <p>My research lies on the intersection of agricultural economics, environmental governance, and behavioural experiments.</p>
-<section id="phd-research" class="level3">
-<h3 data-anchor-id="phd-research">PhD research</h3>
-<p>My PhD research investigated farmer preferences for the institutional design of agri-environmental contracts. The dissertation can be found <a href="https://doi.org/10.15488/20404">here</a>.</p>
+<section id="recent-publications" class="level2 section-head">
+<h2 data-anchor-id="recent-publications">Recent publications</h2>
+<p><a href="../research/publications.html" class="pub-btn">All publications</a></p>
 </section>
+<div id="listing-publications-list" class="quarto-listing quarto-listing-container-custom">
+<div class="pub-list">
+  <article class="pub">
+    <div class="pub-year">2026</div>
+    <div>
+      <div class="pub-title">A Pre-Registration Template for Transparent Choice Experiment Research</div>
+      <div class="pub-journal">Q Open</div>
+      <div class="pub-authors">Sagebiel, J., <strong>Schulze, C.</strong>, &amp; Rommel, J.</div>
+      <a class="pub-btn" href="https://doi.org/10.1093/qopen/qoag026" target="_blank" rel="noopener">DOI</a>
+    </div>
+  </article>
+  <article class="pub">
+    <div class="pub-year">2026</div>
+    <div>
+      <div class="pub-title">Convergent Validity in Incentive-Compatible Contingent Valuation: Bid-vector and elicitation format effects</div>
+      <div class="pub-journal">Journal of Environmental Economics and Management</div>
+      <div class="pub-authors">Zawadzki, W., Czajkowski, M., Rommel, J., Sagebiel, J., &amp; <strong>Schulze, C.</strong></div>
+      <a class="pub-btn" href="https://doi.org/10.1016/j.jeem.2026.103410" target="_blank" rel="noopener">DOI</a>
+    </div>
+  </article>
+  <article class="pub">
+    <div class="pub-year">2026</div>
+    <div>
+      <div class="pub-title">Volumetric choice experiments and welfare measures in a subsidy-driven context</div>
+      <div class="pub-journal">Resource and Energy Economics</div>
+      <div class="pub-authors">Budziński, W., Czajkowski, M., Le Clec’h, S., Markiewicz, O., Matzdorf, B., Opatrný, M., Rommel, J., Sagebiel, J., <strong>Schulze, C.</strong>, Ščasný, M., van Bussel, L., Zagórska, K., &amp; Zawadzki, W.</div>
+      <a class="pub-btn" href="https://doi.org/10.1016/j.reseneeco.2026.101572" target="_blank" rel="noopener">DOI</a>
+    </div>
+  </article>
+  <article class="pub">
+    <div class="pub-year">2026</div>
+    <div>
+      <div class="pub-title">Weak pulse: a Q-methodology study of stakeholder viewpoints on barriers in European food legume value chains</div>
+      <div class="pub-journal">Food Policy</div>
+      <div class="pub-authors">Rønn, T. H., <strong>Schulze, C.</strong>, Czajkowski, M., Matzdorf, B., Moreno-Pérez, O. M., Olsen, S. B., Termansen, M., &amp; Zawadzki, W.</div>
+      <a class="pub-btn" href="https://doi.org/10.1016/j.foodpol.2025.103033" target="_blank" rel="noopener">DOI</a>
+    </div>
+  </article>
+  <article class="pub">
+    <div class="pub-year">2026</div>
+    <div>
+      <div class="pub-title">Private or Public? Farmer Preferences and Identities in Agri-Environmental Contract Implementation</div>
+      <div class="pub-journal">Journal of Agricultural Economics</div>
+      <div class="pub-authors"><strong>Schulze, C.</strong>, Glenk, K., Sagebiel, J., &amp; Matzdorf, B.</div>
+      <a class="pub-btn" href="https://doi.org/10.1111/1477-9552.70011" target="_blank" rel="noopener">DOI</a>
+    </div>
+  </article>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<section id="recent-presentations" class="level2 section-head">
+<h2 data-anchor-id="recent-presentations">Recent presentations</h2>
+<p><a href="../research/presentations.html" class="pub-btn">All presentations</a></p>
 </section>
-<section id="publications" class="level2">
-<h2 data-anchor-id="publications">Publications</h2>
-<p>Sagebiel, J., <strong>Schulze, C.</strong>, &amp; Rommel, J. (2026). A Pre-Registration Template for Transparent Choice Experiment Research. <em>Q Open</em>, qoag026.</p>
-<p>Zawadzki, W., Czajkowski, M., Rommel, J., Sagebiel, J., &amp; <strong>Schulze, C.</strong> (2026). Convergent Validity in Incentive-Compatible Contingent Valuation: Bid-vector and elicitation format effects. <em>Journal of Environmental Economics and Management</em>, 103410.</p>
-<p>Budziński, W., Czajkowski, M., Le Clec’h, S., Markiewicz, O., Matzdorf, B., Opatrný, M., … &amp; Zawadzki, W. (2026). Volumetric choice experiments and welfare measures in a subsidy-driven context. <em>Resource and Energy Economics</em>, 101572.</p>
-<p>Rønn, T. H., <strong>Schulze, C.</strong>, Czajkowski, M., Matzdorf, B., Moreno-Pérez, O. M., Olsen, S. B., … &amp; Zawadzki, W. (2026). Weak pulse: a Q-methodology study of stakeholder viewpoints on barriers in European food legume value chains. <em>Food Policy</em>, 139, 103033.</p>
-<p><strong>Schulze, C.</strong>, Glenk, K., Sagebiel, J., &amp; Matzdorf, B. (2026). Private or Public? Farmer Preferences and Identities in Agri‐Environmental Contract Implementation. <em>Journal of Agricultural Economics</em>, 77(1), 107-129.</p>
-<p>Moroder, A., Reichenspurner, M., Erismann, C., <strong>Schulze, C.</strong>, &amp; Matzdorf, B. (2025). Farmers’ views on the institutional design of agri-environmental collectives: a case study in Brandenburg, Germany. <em>Journal of Environmental Planning and Management</em>, 1-29.</p>
-<p>Baaken, M. C., Kuhfuss, L., Bougherara, D., Czajkowski, M., Rodriguez‐Entrena, M., Höhler, J., … &amp; Zagórska, K. (2025). Multi‐country perspectives on best practices and barriers to preference elicitation lab‐in‐the‐field experiments with farmers. <em>Applied Economic Perspectives and Policy</em>, 47(2), 723-746.</p>
-<p>Pätzke, F., <strong>Schulze, C.</strong>, Hack, J., Castro-Arce, K., Neumann, V. A., &amp; Schröter, B. (2024). Attitudes of political-administrative decision makers towards the implementation of nature-based solutions in water management–a case study on a hypothetical constructed wetland in the Tárcoles River basin. <em>Ecosystems and People</em>, 20(1), 2339228.</p>
-<p><strong>Schulze, C.</strong>, Matzdorf, B., Rommel, J., Czajkowski, M., García-Llorente, M., Gutiérrez-Briceño, I., … &amp; Zawadzki, W. (2024). Between farms and forks: Food industry perspectives on the future of EU food labelling. <em>Ecological Economics</em>, 217, 108066.</p>
-<p><strong>Schulze, C.</strong>, Zagórska, K., Häfner, K., Markiewicz, O., Czajkowski, M., &amp; Matzdorf, B. (2023). Using farmers’ ex ante preferences to design agri‐environmental contracts: A systematic review. <em>Journal of Agricultural Economics</em>, 75(1), 44-83.</p>
-<p><strong>Schulze, C.</strong>, &amp; Matzdorf, B. (2023). The institutional design of agri-environmental contracts-How stakeholder attitudes can inform policy making. <em>Q Open</em>, 3(1), qoad001.</p>
-<p>Rommel, J., Sagebiel, J., Baaken, M. C., Barreiro‐Hurlé, J., Bougherara, D., Cembalo, L., … &amp; Zagórska, K. (2022). Farmers’ risk preferences in 11 European farming systems: A multi‐country replication of Bocquého et al.(2014). <em>Applied Economic Perspectives and Policy</em>, 45(3), 1374-1399.</p>
-<p>Rommel, J., <strong>Schulze, C.</strong>, Matzdorf, B., Sagebiel, J., &amp; Wechner, V. (2022). Learning about German farmers’ willingness to cooperate from public goods games and expert predictions. <em>Q Open</em>, 3(3), qoac023.</p>
-<p>Sattler, C., Rommel, J., Chen, C., García-Llorente, M., Gutiérrez-Briceño, I., Prager, K., … &amp; Kelemen, E. (2022). Participatory research in times of COVID-19 and beyond: Adjusting your methodological toolkits. <em>One Earth</em>, 5(1), 62-73.</p>
-<p>Tafel, L., Ott, E., Brillinger, M., <strong>Schulze, C.</strong>, &amp; Schröter, B. (2021). Attitudes of administrative decision-makers towards nature-based solutions for flood risk management in Germany. <em>Sustainability Science</em>, 1-15.</p>
-<p>Glenk, K., Faccioli, M., Martin-Ortega, J., <strong>Schulze, C.</strong>, &amp; Potts, J. (2021). The opportunity cost of delaying climate action: Peatland restoration and resilience to climate change. <em>Global Environmental Change</em>, 70, 102323.</p>
-<p>Norris, J., Matzdorf, B., Barghusen, R., <strong>Schulze, C.</strong>, &amp; van Gorcum, B. (2021). Viewpoints on Cooperative Peatland Management: Expectations and Motives of Dutch Farmers. <em>Land</em>, 10(12), 1326.</p>
+<div id="listing-presentations-list" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-4">
+<div class="g-col-1" data-index="0" data-listing-date-sort="1796079600000" data-listing-file-modified-sort="1797275573992" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="109">
+<a href="../research/presentations/2026-12-goettingen.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../blog/fifth-post/gottingen.png" class="thumbnail-image card-img" style="height: 150px;" alt="Station sign in Göttingen">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Q-methodology as a tool for understanding stakeholder subjectivity in landscape research
+</h5>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Dec 2026
+</div>
+</div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+event
+</td>
+<td class="event">
+International workshop: Transdisciplinary methodologies for working landscape resilience
+</td>
+</tr>
+<tr>
+<td>
+location
+</td>
+<td class="location">
+Göttingen, Germany
+</td>
+</tr>
+</tbody></table>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-listing-date-sort="1786312800000" data-listing-file-modified-sort="1797275573995" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="95">
+<a href="../research/presentations/2026-08-guelph.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../blog/first-post/pres_web.jpg" class="thumbnail-image card-img" style="height: 150px;" alt="Talk in a seminar room at the University of Guelph">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Farmer Behavior in Agri-Environmental Contract Design
+</h5>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Aug 2026
+</div>
+</div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+event
+</td>
+<td class="event">
+Research visit, University of Guelph
+</td>
+</tr>
+<tr>
+<td>
+location
+</td>
+<td class="location">
+Guelph, Canada
+</td>
+</tr>
+</tbody></table>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-listing-date-sort="1774393200000" data-listing-file-modified-sort="1797275573998" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="132">
+<a href="../research/presentations/2026-03-aes-oxford.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/talks/oxford.jpg" class="thumbnail-image card-img" style="height: 150px;" alt="Front quad of Wadham College in Oxford">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Private or Public? Farmer Preferences and Identities in Agri-Environmental Contract Implementation
+</h5>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Mar 2026
+</div>
+</div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+event
+</td>
+<td class="event">
+100th Annual Conference of the Agricultural Economics Society
+</td>
+</tr>
+<tr>
+<td>
+location
+</td>
+<td class="location">
+Oxford, UK
+</td>
+</tr>
+</tbody></table>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="3" data-listing-date-sort="1756332000000" data-listing-file-modified-sort="1797275574001" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="154">
+<a href="../research/presentations/2025-08-eaae-bonn.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/talks/bonn.jpg" class="thumbnail-image card-img" style="height: 150px;" alt="Main building of the University of Bonn at night">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Bid-vector and Elicitation Format Effects in Contingent Valuation: The Trade-off Between Incentive-compatibility and Behavioral Biases
+</h5>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Aug 2025
+</div>
+</div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+event
+</td>
+<td class="event">
+18th Congress of the European Association of Agricultural Economists
+</td>
+</tr>
+<tr>
+<td>
+location
+</td>
+<td class="location">
+Bonn, Germany
+</td>
+</tr>
+</tbody></table>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 
 
-</section>
 </main> 
   </div>
 </div>
