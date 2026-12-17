@@ -1,3 +1,14 @@
+- title: Reward
+  path: https://reward-project.eu/
+  image: images/reward-reward.png
+  description: >
+    Reward (*Horizon Europe*, 2026-2030) studies how innovative payments for agri-environmental 
+    public goods can be scaled up from pilots to mainstream use, covering results-based, collective 
+    and spatially coordinated approaches in fourteen innovation hubs across eleven European countries. 
+    I work in the work package on innovative and scalable funding models, leading the task on farmers' 
+    perspectives on fair remuneration, including payment levels, contract duration and risk-sharing.
+  categories: [Q-methodology, Factorial Survey Experiments]
+
 - title: Visionary
   path: https://visionary-project.eu/the-project/
   image: images/visionary_logo.png
@@ -17,7 +28,7 @@
     in nine European countries. I worked in the work package on *ex-ante* analysis of novel contracts, leading 
     the task on consumer preferences for label-based approaches that bundle ecosystem service provision with 
     agricultural products, studied through Discrete Choice Experiments in several European countries.
-  categories: [Discrete Choice Experiments, Public Goods Games]
+  categories: [Discrete Choice Experiments, Q-methodology, Public Goods Games]
 
 - title: AgoraNatura
   path: https://www.agora-natura.de/
@@ -27,4 +38,4 @@
     AgoraNatura (*BMBF*, 2016–2020) developed a web-based marketplace matching landowners offering privately 
     financed conservation measures with buyers willing to pay for them. I worked in the sub-project on institutional 
     analysis, studying farmers' ex ante preferences for such contracts via a Discrete Choice Experiment.
-  categories: [Discrete Choice Experiments]
+  categories: [Discrete Choice Experiments, Q-methodology]
